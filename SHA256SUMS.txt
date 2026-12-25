@@ -1,0 +1,20 @@
+# ClipSeek v0.2.0 Third-Party LGPL / Open-Source Corresponding Source Archives
+# Release: https://github.com/clipseeklab/third-party-source/releases/tag/v0.2.0
+#
+# File sizes (bytes) & notes:
+#   libmpv-sources-aarch64-apple-darwin.tar    72796160  (macOS Apple Silicon libmpv 0.41.0 / FFmpeg 9.0.1)
+#   libmpv-sources-x86_64-apple-darwin.tar     72796160  (macOS Intel x64 libmpv 0.41.0 / FFmpeg 9.0.1)
+#   libmpv-sources-x86_64-pc-windows-msvc.tar  90624000  (Windows x64 libmpv 0.41.0 / FFmpeg 9.0.1)
+#   ffmpeg-sources.tar                         79349760  (macOS ARM64 & Intel standalone FFmpeg 8.0.4 CLI)
+#   ffmpeg-sources-windows-x86_64.tar          67020800  (Windows x64 standalone FFmpeg 8.0.4 CLI; original filename: sources.tar in ffmpeg-windows.json)
+#   libheif-1.23.5.tar.gz                       2276803  (Windows x64 unmodified upstream libheif 1.23.5)
+#   libde265-1.1.3.tar.gz                        324452  (Windows x64 unmodified upstream libde265 1.1.3)
+#
+# Verify with: shasum -a 256 -c SHA256SUMS.txt  (macOS) or sha256sum -c SHA256SUMS.txt (Linux/MSYS2)
+fb42a0f95d2e4622f1e226d49270499716e81e19acfb1584ae43c55c1558be36  libmpv-sources-aarch64-apple-darwin.tar
+fb42a0f95d2e4622f1e226d49270499716e81e19acfb1584ae43c55c1558be36  libmpv-sources-x86_64-apple-darwin.tar
+79d9083ce05d9427d5a24a71995b8cb141ade57a79d0b734273366fb43b8f3be  libmpv-sources-x86_64-pc-windows-msvc.tar
+25cb12f66b4192b7fabea1f5c4d33c138420d717897c11a97d1354dd1a4d97f5  ffmpeg-sources.tar
+08b6b189a3d0c2ef0ef2e27b57c3e9487c8ccc60c09c52aa31b99a86dabe8ea3  ffmpeg-sources-windows-x86_64.tar
+fd9036064c4432f0550d15072ddf34956a248279ee9aeaff0fba3fa0f77d8f1a  libheif-1.23.5.tar.gz
+554228bd17788c99a7e63b37ab5634722190e6e2bf60c1dcb01cef328e133905  libde265-1.1.3.tar.gz
